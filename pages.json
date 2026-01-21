@@ -1,0 +1,749 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		// {
+		// 	"path": "pages/test",
+		// 	"style": {
+		// 		"navigationBarTitleText": "",
+		// 		"enablePullDownRefresh": false,
+		// 		"navigationStyle": "custom"
+		// 	}
+		// }
+		//#ifdef MP-WEIXIN
+		{
+			"path": "pages/wx/wx",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		},
+		//#endif
+
+		//#ifndef MP-WEIXIN
+		{
+			"path": "pages/tabbarSbml/home",
+			"style": {
+				"navigationBarTitleText": "运动",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/tabbarSbml/ai",
+			"style": {
+				"navigationBarTitleText": "AI老师",
+				"enablePullDownRefresh": false
+			}
+
+		},
+		{
+			"path": "pages/tabbarSbml/user",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/tabbarSbml/shop",
+			"style": {
+				"navigationBarTitleText": "商城",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/tabbar/home",
+			"style": {
+				"navigationStyle": "custom",
+				// #ifdef MP-WEIXIN
+				"enablePullDownRefresh": true,
+				// #endif
+				"backgroundColorTop": "#f7f7f7"
+			}
+		}, {
+			"path": "pages/tabbar/category",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "分类",
+				"disableScroll": true,
+				"app-plus": {
+					"bounce": "none"
+				}
+			}
+		}, {
+			"path": "pages/tabbar/cart",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "购物车"
+			}
+		}, {
+			"path": "pages/tabbar/user",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/set/userInfo",
+			"style": {
+				"navigationBarTitleText": "个人资料"
+			}
+		}, {
+			"path": "pages/set/set",
+			"style": {
+				"navigationBarTitleText": "设置"
+			}
+		}, {
+			"path": "pages/set/about",
+			"style": {
+				"navigationBarTitleText": "关于"
+			}
+		}, {
+			"path": "pages/set/cutImage/cut",
+			"style": {
+				"navigationStyle": "custom",
+				"animationType": "none",
+				"navigationBarTextStyle": "white"
+			}
+		}, {
+			"path": "pages/public/article",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		}, {
+			"path": "pages/address/list",
+			"style": {
+				"navigationBarTitleText": "收货地址"
+			}
+		}, {
+			"path": "pages/address/manage",
+			"style": {
+				"navigationBarTitleText": "收货地址"
+			}
+		}, {
+			"path": "pages/search/search",
+			"style": {
+				"navigationBarTitleText": "搜索",
+				"app-plus": {
+					"animationType": "slide-in-bottom"
+				}
+			}
+		}, {
+			"path": "pages/product/list",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/product/detail",
+			"style": {
+				"navigationBarTitleText": "商品"
+				// "navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/rating/rating",
+			"style": {
+				"navigationBarTitleText": "商品评价"
+			}
+		}, {
+			"path": "pages/rating/add",
+			"style": {
+				"navigationBarTitleText": "商品评价"
+			}
+		}, {
+			"path": "pages/favorite/favorite",
+			"style": {
+				"navigationBarTitleText": "我的收藏"
+			}
+		}, {
+			"path": "pages/order/createOrder",
+			"style": {
+				"navigationBarTitleText": "确认订单"
+			}
+		}, {
+			"path": "pages/order/list",
+			"style": {
+				"navigationBarTitleText": "我的订单"
+			}
+		}, {
+			"path": "pages/safe/waf",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/order/refund",
+			"style": {
+				"navigationBarTitleText": "申请退款"
+			}
+		},
+		{
+			"path": "pages/order/refundGoods",
+			"style": {
+				"navigationBarTitleText": "提交退货物流信息"
+			}
+		},
+		{
+			"path": "pages/order/detail",
+			"style": {
+				"navigationBarTitleText": "订单详情",
+				"backgroundColorTop": "#f7f7f7",
+				"navigationBarBackgroundColor": "#f7f7f7"
+			}
+		}, {
+			"path": "pages/order/express",
+			"style": {
+				"navigationBarTitleText": "物流信息"
+			}
+		}, {
+			"path": "pages/order/express-list",
+			"style": {
+				"navigationBarTitleText": "查看物流"
+			}
+		}, {
+			"path": "pages/notice/notice",
+			"style": {
+				"navigationBarTitleText": "通知"
+			}
+		}, {
+			"path": "pages/wallet/pay",
+			"style": {
+				"navigationBarTitleText": "支付"
+			}
+		}, {
+			"path": "pages/public/web-view",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/test",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/ranking/ranking",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/user/userInfo",
+			"style": {
+				"navigationBarTitleText": "个人信息",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/user/aboutUs/aboutUs",
+			"style": {
+				"navigationBarTitleText": "关于我们",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/user/aboutUs/cooperate",
+			"style": {
+				"navigationBarTitleText": "商务合作",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/user/agreement/agreement",
+			"style": {
+				"navigationBarTitleText": "协议条款",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/user/help/help",
+			"style": {
+				"navigationBarTitleText": "帮助与反馈",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/user/help/feedback",
+			"style": {
+				"navigationBarTitleText": "帮助与反馈",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/user/integral/integral",
+			"style": {
+				"navigationBarTitleText": "我的健康宝",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/user/integral/integralDetial",
+			"style": {
+				"navigationBarTitleText": "健康宝明细",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/user/userSafe",
+			"style": {
+				"navigationBarTitleText": "账号安全",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/user/withdrawal/withdrawal",
+			"style": {
+				"navigationBarTitleText": "提现",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/user/withdrawal/bindCard",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/user/refund/refund",
+			"style": {
+				"navigationBarTitleText": "跳绳列表",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/user/refund/orderDetial",
+			"style": {
+				"navigationBarTitleText": "跳绳详情",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/advertisement/advertisement",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/auth/account/bindMobile",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "uni_modules/rt-uni-update/components/rt-uni-update/rt-uni-update",
+			"style": {
+				"disableScroll": true,
+				"app-plus": {
+					"backgroundColorTop": "transparent",
+					"background": "transparent",
+					"titleNView": false,
+					"scrollIndicator": false,
+					"popGesture": "none",
+					"animationType": "fade-in",
+					"animationDuration": 200
+
+				}
+			}
+		}, {
+			"path": "pages/proxy/proxy",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/partner/addPartner/addPartner",
+			"style": {
+				"navigationBarTitleText": "成为合伙人",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/partner/addPartner/applicationList",
+			"style": {
+				"navigationBarTitleText": "申请记录",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/area/area",
+			"style": {
+				"navigationBarTitleText": "代理管理",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/school/school",
+			"style": {
+				"navigationBarTitleText": "学校管理",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/class/class",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/grade/grade",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/school/addSchool",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/class/addClass",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/grade/addGrade",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/auth/account/logOff",
+			"style": {
+				"navigationBarTitleText": "申请注销账号",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/auth/account/giveUpLogOff",
+			"style": {
+				"navigationBarTitleText": "放弃注销",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/user/property/property",
+			"style": {
+				"navigationBarTitleText": "我的资产",
+				"enablePullDownRefresh": false
+			}
+
+		},
+		{
+			"path": "pages/user/withdrawal/withdrawLog",
+			"style": {
+				"navigationBarTitleText": "提现记录",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/addPartner/addPartner",
+			"style": {
+				"navigationBarTitleText": "成为合伙人",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/partner/addPartner/applicationList",
+			"style": {
+				"navigationBarTitleText": "申请记录",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/area/area",
+			"style": {
+				"navigationBarTitleText": "代理管理",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/school/school",
+			"style": {
+				"navigationBarTitleText": "学校管理",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/class/class",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/grade/grade",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/school/addSchool",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/class/addClass",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/grade/addGrade",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/auth/account/logOff",
+			"style": {
+				"navigationBarTitleText": "申请注销账号",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/auth/account/giveUpLogOff",
+			"style": {
+				"navigationBarTitleText": "放弃注销",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/user/property/property",
+			"style": {
+				"navigationBarTitleText": "我的资产",
+				"enablePullDownRefresh": false
+			}
+
+		},
+		{
+			"path": "pages/user/withdrawal/withdrawLog",
+			"style": {
+				"navigationBarTitleText": "提现记录",
+				"enablePullDownRefresh": false
+			}
+
+		}
+
+		, {
+			"path": "pages/user/withdrawal/cardList",
+			"style": {
+				"navigationBarTitleText": "我的银行卡",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/partner/partnerManage/class/student",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		},
+		{
+			"path": "pages/partner/partnerManage/school/teacher",
+			"style": {
+				"navigationBarTitleText": "教师入驻审核",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/contest/contest",
+			"style": {
+				"navigationBarTitleText": "赛事列表",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/contest/addContest",
+			"style": {
+				"navigationBarTitleText": "赛事发布",
+				"enablePullDownRefresh": false
+			}
+
+		},
+		//#endif
+		{
+			"path": "pages/wx/receipt/receipt",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		},
+		{
+			"path": "pages/download/app",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/btLink/btLink",
+			"style": {
+				"navigationBarTitleText": "连接向导",
+				"enablePullDownRefresh": false
+			}
+
+		},
+		{
+			"path": "pages/auth/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/uploadData/uploadData",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		},
+		{
+			"path": "pages/user/agreement/service",
+			"style": {
+				"navigationBarTitleText": "公告详情",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/contest/addReferee",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/test/socket",
+			"style": {
+				"navigationBarTitleText": "socket测试",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/btLink/linkDetail",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/homeWork/homeWork",
+			"style": {
+				"navigationBarTitleText": "我的作业",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/homeWork/homeWorkDetial",
+			"style": {
+				"navigationBarTitleText": "作业详情",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/homeWork/homeWorkUp",
+			"style": {
+				"navigationBarTitleText": "提交作业",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/cloudeData/cloudeData",
+			"style": {
+				"navigationBarTitleText": "我的跳绳数据",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/advertising/advertisingList",
+			"style": {
+				"navigationBarTitleText": "广告列表",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/advertising/adProfitDetail",
+			"style": {
+				"navigationBarTitleText": "广告详情",
+				"enablePullDownRefresh": false
+			}
+
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "神比孖良",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"backgroundColor": "#f8f8f8",
+		"pageOrientation": "portrait",
+		"app-plus": {
+			"pullToRefresh": {
+				"style": "circle",
+				"color": "#ff536f"
+			}
+		}
+	}
+	//小程序打包隐藏tabbar
+	//#ifndef MP-WEIXIN
+	,
+	"tabBar": {
+		"color": "#C0C4CC",
+		"selectedColor": "#000000",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+				"pagePath": "pages/tabbarSbml/home",
+				"iconPath": "static/images/tabbar/sport.png",
+				"selectedIconPath": "static/images/tabbar/sport1.png",
+				"text": "运动"
+			},
+			{
+				"pagePath": "pages/tabbarSbml/ai",
+				"iconPath": "static/images/tabbar/home.png",
+				"selectedIconPath": "static/images/tabbar/home1.png",
+				"text": "AI老师"
+			},
+			{
+				"pagePath": "pages/tabbarSbml/shop",
+				"iconPath": "static/images/tabbar/shop.png",
+				"selectedIconPath": "static/images/tabbar/shop2.png",
+				"text": "商城"
+			},
+			{
+				"pagePath": "pages/tabbarSbml/user",
+				"iconPath": "static/images/tabbar/mine.png",
+				"selectedIconPath": "static/images/tabbar/mine1.png",
+				"text": "我的"
+			}
+		]
+	}
+	//#endif
+}

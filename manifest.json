@@ -1,0 +1,147 @@
+{
+    "name" : "神比孖良",
+    "appid" : "__UNI__230EF0D",
+    "versionName" : "1.1.3",
+    "versionCode" : 30,
+    "h5" : {
+        "devServer" : {
+            "port" : 80,
+            "disableHostCheck" : true,
+            "proxy" : {
+                "/api" : {
+                    "target" : "http://192.168.0.177:8000",
+                    "changeOrigin" : true,
+                    "secure" : false
+                },
+                "/v1" : {
+                    "target" : "https://openai.api2d.net",
+                    "changeOrigin" : true,
+                    "secure" : false
+                }
+            }
+        },
+        "router" : {
+            "mode" : "history",
+            "bash" : "/"
+        }
+    },
+    "app-plus" : {
+        "modules" : {
+            "Bluetooth" : {},
+            "OAuth" : {},
+            "Payment" : {},
+            "Geolocation" : {},
+            "Share" : {},
+            "Camera" : {}
+        },
+        "compatible" : {
+            "ignoreVersion" : true
+        },
+        "distribute" : {
+            "distribute" : {
+                "orientation" : [ "portrait-primary" ]
+            },
+            "android" : {
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.BLUETOOTH\"/>",
+                    "<uses-permission android:name=\"android.permission.BLUETOOTH_ADMIN\"/>",
+                    "<uses-permission android:name=\"android.permission.BLUETOOTH_PRIVILEGED\"/>",
+                    "<uses-permission android:name=\"android.permission.CALL_PHONE\"/>",
+                    "<uses-permission android:name=\"android.permission.MODIFY_AUDIO_SETTINGS\"/>",
+                    "<uses-permission android:name=\"android.permission.BLUETOOTH\"/>",
+                    "<uses-permission android:name=\"android.permission.BLUETOOTH_ADMIN\"/>"
+                ]
+            },
+            "sdkConfigs" : {
+                "oauth" : {
+                    "weixin" : {
+                        "appid" : "wx2134628d266f4d05",
+                        "UniversalLinks" : "https://mobile.shbml.cn/app/"
+                    },
+                    "apple" : {}
+                },
+                "ad" : {},
+                "payment" : {
+                    "weixin" : {
+                        "__platform__" : [ "ios", "android" ],
+                        "appid" : "wx2134628d266f4d05",
+                        "UniversalLinks" : "https://mobile.shbml.cn/app/"
+                    }
+                },
+                "geolocation" : {
+                    "amap" : {
+                        "__platform__" : [ "ios", "android" ],
+                        "appkey_ios" : "fec12bda37ad3a1d635fe372c1411884",
+                        "appkey_android" : "fec12bda37ad3a1d635fe372c1411884"
+                    }
+                },
+                "share" : {
+                    "weixin" : {
+                        "appid" : "wx2134628d266f4d05",
+                        "UniversalLinks" : "https://mobile.shbml.cn/app/"
+                    }
+                }
+            },
+            "ios" : {
+                "dSYMs" : false,
+                "idfa" : false,
+                "privacyDescription" : {
+                    "NSPhotoLibraryUsageDescription" : "APP需要您的同意，才能访问相册进行图片发布信息功能，如禁止将无法发布图片",
+                    "NSPhotoLibraryAddUsageDescription" : "APP需要您的同意，才能访问相册进行图片存储信息功能，如禁止将无法存储图片",
+                    "NSBluetoothPeripheralUsageDescription" : "我们将获取您的蓝牙权限用于跳绳连接准备",
+                    "NSBluetoothAlwaysUsageDescription" : "我们将获取您的蓝牙权限用于跳绳连接准备",
+                    "NSSpeechRecognitionUsageDescription" : "我们将获取您的蓝牙权限用于跳绳连接准备",
+                    "NSCameraUsageDescription" : "APP需要您的同意，才能访问相机与摄像头进行拍摄图片信息，如禁止将无法拍照拍摄图片，无法更新信息"
+                }
+            },
+            "icons" : {
+                "android" : {
+                    "hdpi" : "unpackage/res/icons/72x72.png",
+                    "xhdpi" : "unpackage/res/icons/96x96.png",
+                    "xxhdpi" : "unpackage/res/icons/144x144.png",
+                    "xxxhdpi" : "unpackage/res/icons/192x192.png"
+                },
+                "ios" : {
+                    "appstore" : "unpackage/res/icons/1024x1024.png",
+                    "ipad" : {
+                        "app" : "unpackage/res/icons/76x76.png",
+                        "app@2x" : "unpackage/res/icons/152x152.png",
+                        "notification" : "unpackage/res/icons/20x20.png",
+                        "notification@2x" : "unpackage/res/icons/40x40.png",
+                        "proapp@2x" : "unpackage/res/icons/167x167.png",
+                        "settings" : "unpackage/res/icons/29x29.png",
+                        "settings@2x" : "unpackage/res/icons/58x58.png",
+                        "spotlight" : "unpackage/res/icons/40x40.png",
+                        "spotlight@2x" : "unpackage/res/icons/80x80.png"
+                    },
+                    "iphone" : {
+                        "app@2x" : "unpackage/res/icons/120x120.png",
+                        "app@3x" : "unpackage/res/icons/180x180.png",
+                        "notification@2x" : "unpackage/res/icons/40x40.png",
+                        "notification@3x" : "unpackage/res/icons/60x60.png",
+                        "settings@2x" : "unpackage/res/icons/58x58.png",
+                        "settings@3x" : "unpackage/res/icons/87x87.png",
+                        "spotlight@2x" : "unpackage/res/icons/80x80.png",
+                        "spotlight@3x" : "unpackage/res/icons/120x120.png"
+                    }
+                }
+            },
+            "splashscreen" : {
+                "useOriginalMsgbox" : true
+            }
+        }
+    },
+    "mp-weixin" : {
+        "appid" : "wx5ade87f726acc57f",
+        "setting" : {
+            "es6" : true,
+            "postcss" : true,
+            "minified" : true
+        },
+        "permission" : {
+            "scope.userLocation" : {
+                "desc" : "使用蓝牙通讯"
+            }
+        }
+    }
+}
